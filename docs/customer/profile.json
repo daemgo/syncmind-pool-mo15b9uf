@@ -1,0 +1,133 @@
+{
+  "companyName": "杭州天霖云数字科技有限公司",
+  "shortName": "天霖云",
+  "summary": "杭州本地中小型数字科技企业，聚焦云计算与数字化服务领域，公开信息极少，网络曝光度低，判断为早期或细分市场运营的技术服务商。",
+  "industry": "科技/软件",
+  "subIndustry": "数字化转型服务 / 云计算",
+  "scale": "中小型（推断50人以内）",
+  "mainBusiness": "数字化技术服务，可能涵盖云平台搭建、数字化系统集成或行业SaaS产品",
+  "products": [
+    { "name": "数字化解决方案（推断）", "description": "面向中小企业提供云端数字化服务，具体产品形态未知" }
+  ],
+  "targetCustomers": ["中小型企业", "政企单位（推断）"],
+  "businessModel": "项目制 / SaaS订阅（推断）",
+  "rating": null,
+  "tags": ["云计算", "数字科技", "杭州本地"],
+  "website": null,
+  "slogan": null,
+  "isListed": false,
+  "stockCode": null,
+  "revenueScale": null,
+  "registration": {
+    "registeredName": "杭州天霖云数字科技有限公司",
+    "registeredCapital": null,
+    "paidCapital": null,
+    "establishedDate": null,
+    "legalRepresentative": null,
+    "businessStatus": null,
+    "shareholders": [],
+    "branchCount": null,
+    "interpretation": "多渠道搜索均无法获取该公司工商信息，可能为近年注册的小规模企业，或名称存在细微差异导致未被检索到。建议通过国家企业信用信息公示系统核实全称及基础工商数据。",
+    "organizationType": "有限责任公司（推断）",
+    "keyFindings": [
+      "公开网络信息极少，企业网络曝光度极低，可能成立时间较短或以项目制经营为主",
+      "未查询到融资记录，判断为自有资金运营的小型科技公司",
+      "无官网及品牌传播物料，市场化程度较低，客户获取可能依赖本地关系网络"
+    ]
+  },
+  "organization": {
+    "type": "小型扁平化组织（推断）",
+    "decisionChain": "创始人/CEO直接决策，采购决策链短，通常1-2人拍板",
+    "keyPersons": [],
+    "salesStrategy": "直接触达法人/创始人，采用短决策链攻关策略。初次接触建议以行业痛点切入，快速验证需求，适合小单快打路线。"
+  },
+  "timing": {
+    "phase": "信息盲区期",
+    "analysisBasis": [
+      "公开信息极度匮乏，无法判断企业当前所处发展阶段",
+      "杭州数字科技赛道整体处于存量竞争阶段，中小型服务商面临较大生存压力",
+      "命名含「云」+「数字科技」，契合2020-2023年数字化热潮注册高峰期"
+    ],
+    "entryStrategy": "建议优先通过工商系统核实公司真实存续状态，再通过行业协会、本地科技园区或领英找到关键联系人，以数字化降本增效为切入点建立首次对话。",
+    "urgency": "低（信息不足，需先完成基础信息核实）"
+  },
+  "hiring": {
+    "keySignals": []
+  },
+  "competition": {
+    "industryRank": null,
+    "marketShare": null,
+    "mainCompetitors": ["杭州本地同类数字化服务商", "阿里云本地集成商", "用友网络", "金蝶软件"],
+    "knownClients": []
+  },
+  "riskAndPolicy": {
+    "legal": {
+      "lawsuitCount": null,
+      "executedPerson": false,
+      "dishonestPerson": false,
+      "businessAnomalies": [],
+      "equityFreeze": false
+    },
+    "policy": {
+      "isSpecializedSME": false,
+      "smeLevel": "",
+      "isHighTech": false,
+      "digitalTransformation": false,
+      "esgGreen": false
+    }
+  },
+  "painPoints": [
+    {
+      "area": "客户管理",
+      "description": "小型科技服务商客户信息通常分散在个人微信、Excel，销售过程不透明，续约跟进缺乏系统化管理",
+      "severity": "高"
+    },
+    {
+      "area": "项目管理",
+      "description": "多项目并行交付时进度不透明、资源冲突频发，尤其在人力有限情况下更为突出",
+      "severity": "高"
+    },
+    {
+      "area": "知识管理",
+      "description": "技术经验留存个人，团队规模小时依赖关键人，人员流动风险大",
+      "severity": "中"
+    },
+    {
+      "area": "回款管理",
+      "description": "项目制业务账期长、回款节点分散，小企业现金流压力大，合同与回款缺乏系统追踪",
+      "severity": "中"
+    },
+    {
+      "area": "交付管理",
+      "description": "客户需求变更频繁，交付标准不清晰，验收易产生争议，影响回款和口碑",
+      "severity": "中"
+    }
+  ],
+  "opportunities": [
+    {
+      "area": "CRM / 客户成功",
+      "description": "帮助其管理自身客户资产，从Excel迁移至系统化CRM，提升续约率和客户价值挖掘",
+      "likelihood": "高"
+    },
+    {
+      "area": "项目与交付管理",
+      "description": "提供轻量级项目管理工具，解决多项目并行的进度可视化和资源分配问题",
+      "likelihood": "中"
+    },
+    {
+      "area": "合同与回款管理",
+      "description": "通过合同管理和应收跟踪工具改善现金流，对现金流压力较大的小型服务商吸引力强",
+      "likelihood": "中"
+    }
+  ],
+  "analysisPath": "A",
+  "confidence": 25,
+  "metadata": {
+    "createdAt": "2026-04-16T00:00:00.000Z",
+    "updatedAt": "2026-04-16T00:00:00.000Z",
+    "createdBy": "AI",
+    "version": "1.0",
+    "sources": [],
+    "confidence": 25
+  }
+}
